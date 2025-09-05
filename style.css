@@ -1,0 +1,57 @@
+/* Created seperate file for styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    position: relative;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper {
+    width: 280px;
+    height: 340px;
+}
+
+.swiper-slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+}
+
+.swiper-slide:nth-child(1n) {
+    background: url('assets/pic1.jpeg') no-repeat center center / cover;
+}
+
+.swiper-slide:nth-child(2n) {
+    background: url('assets/pic2.jpeg') no-repeat center center / cover;
+}
+
+.swiper-slide:nth-child(3n) {
+    background: url('assets/pic3.jpeg') no-repeat center center / cover;
+}
+
+.swiper-slide:nth-child(4n) {
+    background: url('assets/pic4.jpeg') no-repeat center center / cover;
+}
+
+.swiper-slide:nth-child(5n) {
+    background: url('assets/pic5.jpeg') no-repeat center center / cover;
+}
+
+.swiper-slide:nth-child(6n) {
+    background: url('assets/pic6.jpeg') no-repeat center center / cover;
+}
+
+.swiper-slide:nth-child(7n) {
+    background: url('assets/pic7.jpeg') no-repeat center center / cover;
+}
